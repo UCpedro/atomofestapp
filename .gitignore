@@ -1,0 +1,41 @@
+# =============================================================================
+# Xcode / Swift
+# =============================================================================
+build/
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+
+# Swift Package Manager
+.swiftpm/
+.build/
+Package.resolved
+
+# Xcode Cloud / CI artefactos
+xcshareddata/IDEWorkspaceChecks.plist
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Outputs / logs
+*.log
+*.xcresult/
+
+# Secretos locales (por si en el futuro mueves credenciales aquí)
+# SupabaseConfig.swift está commiteado porque solo contiene la anon/publishable
+# key (segura para cliente). Si más adelante usas un .env, descomenta:
+# .env
+# .env.local
